@@ -427,7 +427,7 @@ summary {
 <!-- About Me Section -->
 <div class="bio-card" id="about">
   <div class="bio-main">
-     I am <strong>Zesheng Zhang</strong>, an undergraduate student majoring in <strong>Artificial Intelligence</strong> at <strong>Anhui University of Science and Technology</strong>. My research interests lie in <strong>Evolutionary Computation</strong>, <strong>Intelligent Optimization</strong>, <strong>Data Mining</strong>, <strong>Machine Learning</strong>, <strong>Reinforcement Learning</strong> and <strong>Pattern Recognition</strong>. I aim to refine the mathematical theory of evolutionary computation using fundamental mathematical principles and to use this framework to explain the field, thereby thoroughly breaking open the "black box" of artificial intelligence and achieving explainable AI.
+     I am <strong>Zesheng Zhang</strong>, an undergraduate student majoring in <strong>Artificial Intelligence</strong> at <strong>Anhui University of Science and Technology</strong>, and I will soon pursue my Master's degree in <strong>Intelligent Science and Technology</strong> at <strong>Southeast University</strong>. My research interests lie in <strong>Evolutionary Computation</strong>, <strong>Intelligent Optimization</strong>, <strong>Data Mining</strong>, <strong>Machine Learning</strong>, <strong>Reinforcement Learning</strong> and <strong>Pattern Recognition</strong>. I aim to refine the mathematical theory of evolutionary computation using fundamental mathematical principles and to use this framework to explain the field, thereby thoroughly breaking open the "black box" of artificial intelligence and achieving explainable AI.
   </div>
 
   <div class="tag-row">
@@ -475,7 +475,7 @@ summary {
 
       <div>
         <div class="edu-name">Southeast University</div>
-        <div class="edu-meta">M.Eng. in Artificial Intelligence &nbsp; | &nbsp; Sep. 2027 – Jun. 2030</div>
+        <div class="edu-meta">M.Eng. in Intelligent Science and Technology &nbsp; | &nbsp; Sep. 2027 – Jun. 2030</div>
       </div>
     </div>
 
